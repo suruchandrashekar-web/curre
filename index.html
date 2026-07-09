@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</head>
+<body>
+
+<div class="main">
+
+    <h1 class="heading2">Currency Converter</h1>
+
+    <p class="heading3">Enter Amount</p>
+
+    <input type="number" id="ch1" placeholder="Enter Amount">
+
+    <div class="drop-list">
+
+        <!-- From -->
+        <div class="form">
+            <p>From</p>
+
+            <div class="select-box1">
+                <img src="https://flagsapi.com/IN/flat/64.png" width="40" alt="Flag">
+
+                <!-- JavaScript options ni automatic ga add chestundi -->
+                <select class="select1"></select>
+            </div>
+        </div>
+
+        <!-- Exchange Icon -->
+        <div class="icon">
+            <i class="fas fa-exchange-alt"></i>
+        </div>
+
+        <!-- To -->
+        <div class="form">
+            <p>To</p>
+
+            <div class="select-box1">
+                <img src="https://flagsapi.com/US/flat/64.png" width="40" alt="Flag">
+
+                <!-- JavaScript options ni automatic ga add chestundi -->
+                <select class="select1"></select>
+            </div>
+        </div>
+
+    </div>
+
+  
+    <div id="ExchangeRate">
+        Result will appear here
+    </div>
+
+
+    <button class="btn1" id="convertBtn">
+        Get Exchange Rate
+    </button>
+
+</div>
+
+
+<script src="indexcountry.js"></script>
+
+
+<script src="index.js"></script>
+
+</body>
+</html>
